@@ -86,12 +86,13 @@ nav a:hover{text-decoration:underline}
 
 /* estimate: the wraps lead to the form */
 .estimate{background:var(--ground)}
+@media (min-width:821px){.estimate{padding-bottom:96px}}
 .est-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}
 .est-copy{padding-left:var(--edge);padding-right:clamp(32px,5vw,72px)}
 .est-copy p{margin:20px 0 36px;font-size:1.1875rem;max-width:32em}
 .chooser{display:grid;grid-auto-rows:1fr}
 .chooser li{display:grid}
-.chooser a{position:relative;display:flex;align-items:center;min-height:124px;padding:16px 128px 12px var(--edge);background:var(--pipe);color:#fff;text-decoration:none}
+.chooser a{position:relative;display:flex;align-items:center;min-height:152px;padding:16px 128px 12px var(--edge);background:var(--pipe);color:#fff;text-decoration:none}
 .chooser li:last-child a{border-bottom-right-radius:0}
 .t{display:grid;gap:4px}
 .say{font-size:1.125rem;line-height:1.35}
