@@ -235,6 +235,13 @@ footer :focus-visible,.next :focus-visible{outline-color:#fff;box-shadow:none}
   .coil-end{gap:16px}
   .coil-end .btn{flex:1;padding-inline:16px;min-height:48px;padding-block:8px}
 }
+@media (max-width:767px){
+  .chooser a{min-height:76px;padding:8px 76px 8px var(--gut)}
+  .say{font-size:1rem}
+  .chooser b{font-size:clamp(1.125rem,5.4vw,1.25rem)}
+  .est-right{padding-top:24px}
+  form{border-radius:var(--r)}
+}
 @media (max-width:480px){.feature h2{font-size:min(30px,8.6vw)}.two{grid-template-columns:1fr}.why dl{gap:32px 20px}}
 @media (max-width:359px){.top .btn{font-size:.9375rem;padding-inline:12px}.brand img{display:none}.why dl{grid-template-columns:1fr}}
 /* display text that drops under 32px at these widths */
