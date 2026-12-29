@@ -70,6 +70,7 @@ nav a:hover{text-decoration:underline}
 /* services */
 .services{padding-top:96px}
 .services h2{max-width:17em}
+.services h2 .line{display:block;white-space:nowrap}
 .feature{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:40px clamp(32px,5vw,80px);align-items:start;padding-right:var(--edge)}
 .feature h2{grid-area:1/2;font-size:clamp(1.5rem,3.1vw,2.875rem)}
 .feature>div{grid-area:2/2}
@@ -226,6 +227,6 @@ footer :focus-visible,.next :focus-visible{outline-color:#fff;box-shadow:none}
   .coil-end{gap:16px}
   .coil-end .btn{flex:1;padding-inline:16px;min-height:48px;padding-block:8px}
 }
-@media (max-width:480px){.two{grid-template-columns:1fr}.why dl{gap:32px 20px}}
+@media (max-width:480px){.feature h2{font-size:min(30px,8.6vw)}.two{grid-template-columns:1fr}.why dl{gap:32px 20px}}
 @media (max-width:359px){.top .btn{font-size:.9375rem;padding-inline:12px}.brand img{display:none}.why dl{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.btn:hover{transform:none}}
