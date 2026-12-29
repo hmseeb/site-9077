@@ -243,6 +243,7 @@ footer :focus-visible,.next :focus-visible{outline-color:#fff;box-shadow:none}
   form{border-radius:var(--r)}
 }
 @media (max-width:480px){.feature h2{font-size:min(30px,8.6vw)}.two{grid-template-columns:1fr}.why dl{gap:32px 20px}}
+@media (max-width:374px){.brand{font-size:.9375rem;gap:6px}}
 @media (max-width:359px){.top .btn{font-size:.9375rem;padding-inline:12px}.brand img{display:none}.why dl{grid-template-columns:1fr}}
 /* display text that drops under 32px at these widths */
 @media (max-width:1184px){.why dt{letter-spacing:-.01em}}
