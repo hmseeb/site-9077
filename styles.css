@@ -62,6 +62,10 @@ nav a:hover{text-decoration:underline}
 .facts li:nth-child(odd)::after{right:-22px;z-index:1}
 .facts li:nth-child(even){padding-left:calc(22px + clamp(20px,3vw,48px))}
 .facts li:nth-child(even)::after{right:var(--edge)}
+/* straps wrap over the ends of the stack and shade the pipe on both sides */
+.facts li::after,.chooser a::after{z-index:1;box-shadow:3px 0 6px rgba(2,16,36,.6),-3px 0 6px rgba(2,16,36,.6)}
+.facts li:nth-child(-n+2)::after{top:-4px;border-radius:3px 3px 0 0}
+.facts li:nth-child(n+3)::after{bottom:-4px;border-radius:0 0 3px 3px}
 
 /* services */
 .services h2{max-width:17em}
@@ -92,6 +96,8 @@ nav a:hover{text-decoration:underline}
 .say{font-size:1.125rem;line-height:1.35}
 .chooser b{font:750 clamp(1.25rem,1.9vw,1.625rem)/1.15 var(--head);font-stretch:112%;letter-spacing:-.015em}
 .chooser a::after{content:"→";right:40px;width:64px;display:grid;place-items:center;font:700 1.75rem/1 var(--body);color:#fff}
+.chooser li:first-child a::after{top:-4px;border-radius:3px 3px 0 0}
+.chooser li:last-child a::after{bottom:-4px;border-radius:0 0 3px 3px}
 .chooser a:hover b,.chooser a[aria-current] b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.2em}
 .chooser a:focus-visible{outline:3px solid #fff;outline-offset:-8px;box-shadow:none}
 .est-right{padding-right:var(--edge)}
@@ -187,6 +193,8 @@ footer :focus-visible,.next :focus-visible{outline-color:#fff;box-shadow:none}
   .facts{grid-template-columns:1fr;grid-auto-rows:46px}
   .facts li,.facts li:nth-child(even){padding:2px 72px 0 var(--gut);font-size:1.0625rem}
   .facts li:nth-child(n)::after{right:var(--gut);width:32px}
+  .facts li:nth-child(2)::after{top:0;border-radius:0}
+  .facts li:nth-child(3)::after{bottom:0;border-radius:0}
   .feature{grid-template-columns:1fr;padding-right:0;gap:28px}
   .feature img{height:auto;aspect-ratio:1/1;border-radius:0}
   .feature>div{padding-inline:var(--gut)}
