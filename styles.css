@@ -78,9 +78,8 @@ nav a:hover{text-decoration:underline}
 .feature .lead{margin:16px 0 20px}
 .feature p+p{margin-top:16px}
 .feature .src,.src{font-size:1rem;color:var(--soft)}
-.pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,3vw,48px);margin-top:clamp(48px,6vw,88px)}
-.pair img{width:100%;height:clamp(300px,31vw,440px);object-fit:cover;border-radius:var(--r);object-position:40% 72%}
-.pair article+article img{object-position:50% 88%}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:clamp(48px,6vw,88px)}
+.pair img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);object-position:center}
 .pair h3{margin:24px 0 8px}
 .pair p{max-width:34em}
 .after{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:clamp(44px,5vw,64px)}
