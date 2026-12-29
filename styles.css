@@ -77,6 +77,14 @@ nav a:hover{text-decoration:underline}
 .feature .lead{margin:16px 0 20px}
 .feature p+p{margin-top:16px}
 .feature .src,.src{font-size:1rem;color:var(--soft)}
+/* heading and copy centre together against the photo */
+@media (min-width:821px){
+  .feature{grid-template-rows:1fr auto auto 1fr;row-gap:0}
+  .feature h2{grid-area:2/2;margin-bottom:40px}
+  .feature>div{grid-area:3/2;align-self:center}
+  .feature img{grid-area:1/1/5/2}
+  .feature p:not(.lead):not(.src){font-size:1.1875rem;line-height:1.6}
+}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:clamp(48px,6vw,88px)}
 .pair img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);object-position:center}
 .pair h3{margin:24px 0 8px}
