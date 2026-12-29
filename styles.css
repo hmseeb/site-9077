@@ -1,5 +1,6 @@
 /* The page is a coil of blue water line: wraps stacked tight, held by black straps.
-   Blue, strap black and warm concrete are sampled from the coil photo. */
+   The turns' blues are sampled from the pipe where it leaves the hero photo;
+   strap black and warm concrete from the coil photo. */
 :root{
   --ink:#1b1d1f; --soft:#4a4f54; --paper:#fff; --ground:#efe9e1; --ground-2:#e0d3c4;
   --blue:#0b5fbd; --blue-text:#0a539f; --act:#f97316; --act-hi:#ff8a35;
@@ -8,7 +9,7 @@
   --head:'Mona Sans','Arial Black',Arial,sans-serif;
   --body:'Atkinson Hyperlegible Next',Verdana,Arial,sans-serif;
   /* one wrap of pipe, seen from the side */
-  --pipe:linear-gradient(180deg,#06386f 0,#0f6fd2 5%,#3f9cf0 10%,#59aef6 13%,#1f7bdc 19%,#0b5fbd 28%,#0b5fbd 68%,#084a97 84%,#04294f 97%,#021a35 100%);
+  --pipe:linear-gradient(180deg,#004593 0,#006be1 5%,#0f9bf5 10%,#37a3f8 13%,#0074e4 19%,#0063d3 25%,#005dcd 68%,#004ba6 84%,#00306a 97%,#001d42 100%);
   --band:linear-gradient(180deg,#0c0d0e 0,#3a3e42 11%,#54595e 14%,#26292c 24%,#1b1d1f 70%,#0d0e0f 100%);
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -45,7 +46,7 @@ nav a{color:var(--ink);text-decoration:none;font-weight:600;padding-block:12px}
 nav a:hover{text-decoration:underline}
 
 /* hero */
-.hero-stage{position:relative;height:clamp(500px,calc(100svh - 212px),880px);overflow:hidden;display:flex;align-items:center}
+.hero-stage{position:relative;height:clamp(500px,calc(100svh - 200px),880px);overflow:hidden;display:flex;align-items:center}
 .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 78%}
 .hero-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,14,.86) 0,rgba(10,20,14,.74) 32%,rgba(10,20,14,.3) 52%,transparent 66%)}
 .hero-text{position:relative;z-index:1;color:#fff;margin-left:var(--edge);width:min(47vw,720px)}
@@ -53,9 +54,7 @@ nav a:hover{text-decoration:underline}
 .hero-text p{margin:24px 0 32px;font-size:clamp(1.125rem,1.45vw,1.3125rem);line-height:1.5;max-width:27em}
 
 /* the wraps */
-.facts{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:12px;grid-auto-rows:64px}
-/* the strap the photo's pipe passes behind before the stacked runs begin */
-.facts::before{content:"";grid-column:1/-1;position:relative;z-index:1;background:linear-gradient(180deg,#1c1e21 0,#3a3e42 18%,#1c1e21 42%,#1c1e21 100%);box-shadow:0 0 6px rgba(2,16,36,.6)}
+.facts{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:64px}
 .facts li{position:relative;display:flex;align-items:center;background:var(--pipe);color:#fff;font:700 clamp(1.125rem,1.75vw,1.5rem)/1.1 var(--head);font-stretch:112%;letter-spacing:-.01em;padding:4px 72px 0 var(--edge)}
 .facts li::after,.chooser a::after,.coil-body::after{content:"";position:absolute;inset-block:0;background:var(--band)}
 .facts li::after{right:0;width:44px}
@@ -64,7 +63,6 @@ nav a:hover{text-decoration:underline}
 .facts li:nth-child(even)::after{right:var(--edge)}
 /* straps wrap over the ends of the stack and shade the pipe on both sides */
 .facts li::after,.chooser a::after{z-index:1;box-shadow:3px 0 6px rgba(2,16,36,.6),-3px 0 6px rgba(2,16,36,.6)}
-.facts li:nth-child(-n+2)::after{top:-4px;border-radius:3px 3px 0 0}
 .facts li:nth-child(n+3)::after{bottom:-4px;border-radius:0 0 3px 3px}
 
 /* services */
@@ -165,7 +163,7 @@ details p{padding:0 44px 20px 0;max-width:38em}
 .coil-body a{color:#fff}
 .coil-end{display:flex;align-items:center;gap:clamp(24px,4vw,64px);padding-right:var(--edge)}
 .tail{position:relative;flex:none;width:52vw;height:var(--w);background:var(--pipe);border-radius:0 calc(var(--w)*.2) calc(var(--w)*.2) 0/0 50% 50% 0}
-.tail::after{content:"";position:absolute;right:0;top:0;height:100%;width:calc(var(--w)*.4);border-radius:50%;background:radial-gradient(closest-side,#031b36 0,#06315f 66%,#0a4c96 70%,#2f8ee8 74%,#1f7bdc 100%)}
+.tail::after{content:"";position:absolute;right:0;top:0;height:100%;width:calc(var(--w)*.4);border-radius:50%;background:radial-gradient(closest-side,#031b36 0,#00306a 66%,#004ba6 70%,#37a3f8 74%,#0074e4 100%)}
 .lost{padding-top:0}
 
 footer{background:var(--ink);color:#e4e5e6;padding-block:clamp(48px,5vw,72px)}
@@ -196,7 +194,6 @@ footer :focus-visible,.next :focus-visible{outline-color:#fff;box-shadow:none}
   .facts{grid-template-columns:1fr;grid-auto-rows:46px}
   .facts li,.facts li:nth-child(even){padding:2px 72px 0 var(--gut);font-size:1.0625rem}
   .facts li:nth-child(n)::after{right:var(--gut);width:32px}
-  .facts li:nth-child(2)::after{top:0;border-radius:0}
   .facts li:nth-child(3)::after{bottom:0;border-radius:0}
   .services{padding-top:72px}
   .feature{grid-template-columns:1fr;grid-template-rows:none;padding-right:0;gap:28px}
