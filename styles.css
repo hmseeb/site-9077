@@ -45,7 +45,7 @@ nav a{color:var(--ink);text-decoration:none;font-weight:600;padding-block:12px}
 nav a:hover{text-decoration:underline}
 
 /* hero */
-.hero-stage{position:relative;height:clamp(500px,calc(100svh - 200px),880px);overflow:hidden;display:flex;align-items:center}
+.hero-stage{position:relative;height:clamp(500px,calc(100svh - 212px),880px);overflow:hidden;display:flex;align-items:center}
 .hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 78%}
 .hero-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,14,.86) 0,rgba(10,20,14,.74) 32%,rgba(10,20,14,.3) 52%,transparent 66%)}
 .hero-text{position:relative;z-index:1;color:#fff;margin-left:var(--edge);width:min(47vw,720px)}
@@ -53,7 +53,9 @@ nav a:hover{text-decoration:underline}
 .hero-text p{margin:24px 0 32px;font-size:clamp(1.125rem,1.45vw,1.3125rem);line-height:1.5;max-width:27em}
 
 /* the wraps */
-.facts{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:64px}
+.facts{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:12px;grid-auto-rows:64px}
+/* the strap the photo's pipe passes behind before the stacked runs begin */
+.facts::before{content:"";grid-column:1/-1;position:relative;z-index:1;background:linear-gradient(180deg,#1c1e21 0,#3a3e42 18%,#1c1e21 42%,#1c1e21 100%);box-shadow:0 0 6px rgba(2,16,36,.6)}
 .facts li{position:relative;display:flex;align-items:center;background:var(--pipe);color:#fff;font:700 clamp(1.125rem,1.75vw,1.5rem)/1.1 var(--head);font-stretch:112%;letter-spacing:-.01em;padding:4px 72px 0 var(--edge)}
 .facts li::after,.chooser a::after,.coil-body::after{content:"";position:absolute;inset-block:0;background:var(--band)}
 .facts li::after{right:0;width:44px}
