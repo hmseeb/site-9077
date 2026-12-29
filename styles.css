@@ -18,7 +18,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 va
 img{display:block;max-width:100%;height:auto}
 h1,h2,h3{font-family:var(--head);font-stretch:112%;font-weight:750;letter-spacing:-.02em;text-wrap:balance;margin:0}
 h2{font-size:clamp(1.875rem,3.7vw,3.25rem);line-height:1.08}
-h3{font-size:clamp(1.25rem,1.8vw,1.5rem);line-height:1.2;letter-spacing:-.012em}
+h3{font-size:clamp(1.25rem,1.8vw,1.5rem);line-height:1.2;letter-spacing:-.01em}
 p{margin:0;text-wrap:pretty}
 ul,ol,dl,dd{margin:0;padding:0;list-style:none}
 a{color:var(--blue-text);text-underline-offset:.18em}
@@ -40,7 +40,9 @@ main:focus{outline:0}
 /* header */
 .top{position:sticky;top:0;z-index:10;background:var(--paper)}
 .top-in{height:72px;padding-inline:var(--edge);display:flex;align-items:center;gap:32px}
-.brand{display:flex;align-items:center;gap:12px;min-height:44px;margin-right:auto;color:var(--ink);text-decoration:none;font:750 1.1875rem/1.1 var(--head);font-stretch:112%;letter-spacing:-.02em}
+.brand{display:flex;align-items:center;gap:12px;min-height:44px;margin-right:auto;color:var(--ink);text-decoration:none;font:750 1.1875rem/1.1 var(--head);font-stretch:112%;letter-spacing:-.01em}
+/* open the word gaps in the display font */
+h1,h2,h3,.brand,.facts li,.after p,.chooser b,.why dt,.foot-name{word-spacing:.08em}
 nav{display:flex;gap:28px}
 nav a{color:var(--ink);text-decoration:none;font-weight:600;padding-block:12px}
 nav a:hover{text-decoration:underline}
@@ -73,7 +75,7 @@ nav a:hover{text-decoration:underline}
 .feature h2{grid-area:1/2;font-size:clamp(1.5rem,3.1vw,2.875rem)}
 .feature>div{grid-area:2/2}
 .feature img{grid-area:1/1/3/2;width:100%;height:clamp(420px,46vw,660px);object-fit:cover;object-position:60% 80%;border-radius:0 var(--r) var(--r) 0}
-.feature h3{font-size:clamp(1.375rem,2vw,1.75rem);line-height:1.1;letter-spacing:-.02em}
+.feature h3{font-size:clamp(1.375rem,2vw,1.75rem);line-height:1.1;letter-spacing:-.01em}
 .feature .lead{margin:16px 0 20px}
 .feature p+p{margin-top:16px}
 .feature .src,.src{font-size:1rem;color:var(--soft)}
@@ -90,7 +92,7 @@ nav a:hover{text-decoration:underline}
 .pair h3{margin:24px 0 8px}
 .pair p{max-width:34em}
 .after{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:clamp(44px,5vw,64px)}
-.after p{font:700 clamp(1.25rem,2vw,1.625rem)/1.25 var(--head);font-stretch:112%;letter-spacing:-.012em}
+.after p{font:700 clamp(1.25rem,2vw,1.625rem)/1.25 var(--head);font-stretch:112%;letter-spacing:-.01em}
 
 /* estimate: the wraps lead to the form */
 .estimate{background:var(--ground)}
@@ -104,7 +106,7 @@ nav a:hover{text-decoration:underline}
 .chooser li:last-child a{border-bottom-right-radius:0}
 .t{display:grid;gap:4px}
 .say{font-size:1.125rem;line-height:1.35}
-.chooser b{font:750 clamp(1.25rem,1.9vw,1.625rem)/1.15 var(--head);font-stretch:112%;letter-spacing:-.015em}
+.chooser b{font:750 clamp(1.25rem,1.9vw,1.625rem)/1.15 var(--head);font-stretch:112%;letter-spacing:-.01em}
 .chooser a::after{content:"→";right:40px;width:64px;display:grid;place-items:center;font:700 1.75rem/1 var(--body);color:#fff}
 .chooser li:first-child a::after{top:-4px;border-radius:3px 3px 0 0}
 .chooser li:last-child a::after{bottom:-4px;border-radius:0 0 3px 3px}
@@ -235,4 +237,10 @@ footer :focus-visible,.next :focus-visible{outline-color:#fff;box-shadow:none}
 }
 @media (max-width:480px){.feature h2{font-size:min(30px,8.6vw)}.two{grid-template-columns:1fr}.why dl{gap:32px 20px}}
 @media (max-width:359px){.top .btn{font-size:.9375rem;padding-inline:12px}.brand img{display:none}.why dl{grid-template-columns:1fr}}
+/* display text that drops under 32px at these widths */
+@media (max-width:1184px){.why dt{letter-spacing:-.01em}}
+@media (max-width:1032px){.feature h2{letter-spacing:-.01em}}
+@media (max-width:864px){h2{letter-spacing:-.01em}}
+@media (max-width:415px){.closing h1,.closing h2{letter-spacing:-.01em}}
+@media (max-width:355px){.hero h1{letter-spacing:-.01em}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.btn:hover{transform:none}}
